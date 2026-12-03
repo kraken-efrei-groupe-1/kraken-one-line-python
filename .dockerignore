@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+output/
+out/
+.pytest_cache/
+.ruff_cache/
+.git
+.github/
+tests/
+reports/
+requirements-dev.txt
+pyproject.toml
+README.md
